@@ -1,0 +1,6 @@
+1;Brasil;CONMEBOL;C;5;5
+2;Argentina;CONMEBOL;C;1;3
+3;França;UEFA;A;2;2
+4;Japão;AFC;A;17;0
+5;Alemanha;UEFA;B;10;4
+6;México;FMFA;A;1;0
